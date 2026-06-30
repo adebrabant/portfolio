@@ -4,6 +4,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: 'Aaron DeBrabant',
   description: 'C++ Software Engineer',
+  base: '/portfolio/',
 
   themeConfig: {
     nav: [
