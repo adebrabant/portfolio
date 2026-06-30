@@ -173,4 +173,4 @@ This work shows:
 
 ## Repository
 
-[View Cocoa Engine on GitHub](https://github.com/adebrabant/Vexxus/tree/master/Cocoa)
+[View Cocoa Engine on GitHub](https://github.com/adebrabant/Cocoa-Engine/tree/master/Cocoa)
